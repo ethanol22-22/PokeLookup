@@ -22,7 +22,7 @@ This is a terminal based Pokemon lookup tool written in Powershell that queries 
 Invoke-WebRequest -Uri "[https://raw.githubusercontent.com/ethanol22-22/PokeLookup/main/Poke-Lookup.ps1](https://raw.githubusercontent.com/ethanol22-22/PokeLookup/main/Poke-Lookup.ps1)" -OutFile ".\Poke-Lookup.ps1"
 ```
 
-### Option 2: Clobe with Git
+### Option 2: Clone with Git
 
 ```powershell
 git clone [https://github.com/ethanol22-22/PokeLookup.git](https://github.com/ethanol22-22/PokeLookup.git)
