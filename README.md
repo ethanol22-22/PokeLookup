@@ -14,6 +14,27 @@ This is a terminal based Pokemon lookup tool written in Powershell that queries 
 - PowerShell (Windows PowerShell 5.1 or Powershell 7+)
 - Internet connection to reach 'https://pokeapi.co'
 
+## Installation
+
+### Option 1: Download Directly in PowerShell
+
+```powershell
+Invoke-WebRequest -Uri "[https://raw.githubusercontent.com/ethanol22-22/PokeLookup/main/Poke-Lookup.ps1](https://raw.githubusercontent.com/ethanol22-22/PokeLookup/main/Poke-Lookup.ps1)" -OutFile ".\Poke-Lookup.ps1"
+```
+
+### Option 2: Clobe with Git
+
+```powershell
+git clone [https://github.com/ethanol22-22/PokeLookup.git](https://github.com/ethanol22-22/PokeLookup.git)
+cd PokeLookup
+```
+
+### Option 3: Direct Download from GitHub
+
+1. Go to the [Releases](https://github.com/ethanol22-22/PokeLookup/releases) page (or click **Code > Download ZIP** on the main repository page).
+2. Download `Poke-Lookup.ps1` (or extract the downloaded ZIP archive).
+3. Open PowerShell in the folder containing `Poke-Lookup.ps1`.
+
 ## Usage
 
 Open the Powershell in the project directory ('poke-lookup-ps')
