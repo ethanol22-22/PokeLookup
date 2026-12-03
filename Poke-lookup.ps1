@@ -43,7 +43,7 @@ function Show-Panels {
         Write-Output ((" " * $leftPad) + $trimmedTitle + (" " * $rightPad))
     }
 
-    Write-Output "$border $border"
+    Write-Output "$border  $border"
 
     for($i = 0; $i -lt $maxRows; $i++) {
         $leftRaw = if ($i -lt $LeftLines.Count) { $LeftLines[$i] } else { "" }
@@ -59,7 +59,7 @@ function Show-Panels {
 
         $leftCell = "| " + $leftRaw.PadRight($innerWidth) + " |"
         $rightCell = "| " + $rightRaw.PadRight($innerWidth) + " |"
-        Write-Output "$leftCell $rightCell"
+        Write-Output "$leftCell  $rightCell"
     }
 
     Write-Output "$border  $border"
