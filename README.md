@@ -1,6 +1,6 @@
 # Poke-Lookup (PowerShell)
 
-This is a terminal based Pokemon lookup tool written in Powershell that queries the public [PokeAPI](https://pokeapi.co/) database and displays the stats and infomation about the Pokemon, side by side in ASCII panels centred in the middle.
+This is a terminal based Pokemon lookup tool written in Powershell that queries the public [PokeAPI](https://pokeapi.co/) database and displays the stats and infomation about the Pokemon, side by side in ASCII panels centered in the middle.
 
 ## features
 
